@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "..\\1.5.sln",
+    "projects": [
+      "1.5\\1.5.vcxproj",
+      "UnitTest1\\UnitTest1.vcxproj"
+    ]
+  }
+}
